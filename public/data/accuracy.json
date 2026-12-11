@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-11T15:26:21.495437",
-  "last_pipeline_run": "2026-12-11T15:26:21.495437",
-  "mae": 5.7,
-  "accuracy_percentage": 70.84,
+  "generated_at": "2026-12-11T22:48:25.063604",
+  "last_pipeline_run": "2026-12-11T22:48:25.063604",
+  "mae": 5.76,
+  "accuracy_percentage": 70.68,
   "source": "live",
-  "sample_count": 10712,
-  "live_validation_count": 10712,
+  "sample_count": 10746,
+  "live_validation_count": 10746,
   "live_per_country": {
     "IN": {
-      "mae": 11.53,
-      "accuracy_percentage": 78.8,
-      "sample_count": 2629,
+      "mae": 11.71,
+      "accuracy_percentage": 78.47,
+      "sample_count": 2663,
       "drift": null
     },
     "US": {
