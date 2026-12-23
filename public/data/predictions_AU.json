@@ -12,7 +12,7 @@
     "test_mae": 3.0,
     "fire_count": 0
   },
-  "generated_at": "2026-12-22T13:24:42.259754Z",
+  "generated_at": "2026-12-23T13:12:12.101278Z",
   "last_data_date": "2026-12-19",
   "forecast": [
     {
@@ -20,80 +20,80 @@
       "horizon_days": 1,
       "confidence": "high",
       "confidence_pct": 95,
-      "mean_pm25": 5.54,
-      "min_pm25": 3.86,
-      "max_pm25": 7.02,
-      "stations": 54
+      "mean_pm25": 5.65,
+      "min_pm25": 3.7,
+      "max_pm25": 7.44,
+      "stations": 109
     },
     {
       "target_date": "2026-12-21",
       "horizon_days": 2,
       "confidence": "high",
       "confidence_pct": 92,
-      "mean_pm25": 5.4,
-      "min_pm25": 3.82,
-      "max_pm25": 6.67,
-      "stations": 54
+      "mean_pm25": 5.5,
+      "min_pm25": 3.75,
+      "max_pm25": 7.31,
+      "stations": 109
     },
     {
       "target_date": "2026-12-22",
       "horizon_days": 3,
       "confidence": "high",
       "confidence_pct": 89,
-      "mean_pm25": 5.25,
-      "min_pm25": 3.9,
-      "max_pm25": 6.37,
-      "stations": 54
+      "mean_pm25": 5.35,
+      "min_pm25": 3.73,
+      "max_pm25": 6.81,
+      "stations": 109
     },
     {
       "target_date": "2026-12-23",
       "horizon_days": 4,
       "confidence": "high",
       "confidence_pct": 86,
-      "mean_pm25": 5.11,
-      "min_pm25": 3.84,
-      "max_pm25": 6.1,
-      "stations": 54
+      "mean_pm25": 5.2,
+      "min_pm25": 3.69,
+      "max_pm25": 6.54,
+      "stations": 109
     },
     {
       "target_date": "2026-12-24",
       "horizon_days": 5,
       "confidence": "high",
       "confidence_pct": 83,
-      "mean_pm25": 4.97,
-      "min_pm25": 3.72,
-      "max_pm25": 5.83,
-      "stations": 54
+      "mean_pm25": 5.05,
+      "min_pm25": 3.64,
+      "max_pm25": 6.21,
+      "stations": 109
     },
     {
       "target_date": "2026-12-25",
       "horizon_days": 6,
       "confidence": "high",
       "confidence_pct": 80,
-      "mean_pm25": 4.82,
-      "min_pm25": 3.54,
-      "max_pm25": 5.58,
-      "stations": 54
+      "mean_pm25": 4.91,
+      "min_pm25": 3.5,
+      "max_pm25": 5.99,
+      "stations": 109
     },
     {
       "target_date": "2026-12-26",
       "horizon_days": 7,
       "confidence": "high",
       "confidence_pct": 77,
-      "mean_pm25": 4.68,
-      "min_pm25": 3.45,
-      "max_pm25": 5.45,
-      "stations": 54
+      "mean_pm25": 4.76,
+      "min_pm25": 3.43,
+      "max_pm25": 5.76,
+      "stations": 109
     },
     {
       "target_date": "2026-12-27",
       "horizon_days": 8,
       "confidence": "medium",
       "confidence_pct": 68,
-      "mean_pm25": 4.84,
-      "min_pm25": 3.69,
-      "max_pm25": 5.54,
-      "stations": 54
+      "mean_pm25": 4.87,
+      "min_pm25": 3.68,
+      "max_pm25": 5.73,
+      "stations": 109
     },
     {
       "target_date": "2026-12-28",
@@ -101,220 +101,220 @@
       "confidence": "medium",
       "confidence_pct": 65,
       "mean_pm25": 4.99,
-      "min_pm25": 3.94,
-      "max_pm25": 5.68,
-      "stations": 54
+      "min_pm25": 3.9,
+      "max_pm25": 5.79,
+      "stations": 109
     },
     {
       "target_date": "2026-12-29",
       "horizon_days": 10,
       "confidence": "medium",
       "confidence_pct": 62,
-      "mean_pm25": 5.15,
-      "min_pm25": 4.13,
-      "max_pm25": 5.79,
-      "stations": 54
+      "mean_pm25": 5.11,
+      "min_pm25": 4.11,
+      "max_pm25": 5.82,
+      "stations": 109
     },
     {
       "target_date": "2026-12-30",
       "horizon_days": 11,
       "confidence": "medium",
       "confidence_pct": 60,
-      "mean_pm25": 5.31,
-      "min_pm25": 4.29,
-      "max_pm25": 5.95,
-      "stations": 54
+      "mean_pm25": 5.22,
+      "min_pm25": 4.28,
+      "max_pm25": 5.9,
+      "stations": 109
     },
     {
       "target_date": "2026-12-31",
       "horizon_days": 12,
       "confidence": "medium",
       "confidence_pct": 58,
-      "mean_pm25": 5.46,
+      "mean_pm25": 5.34,
       "min_pm25": 4.48,
-      "max_pm25": 6.17,
-      "stations": 54
+      "max_pm25": 5.97,
+      "stations": 109
     },
     {
       "target_date": "2027-01-01",
       "horizon_days": 13,
       "confidence": "medium",
       "confidence_pct": 55,
-      "mean_pm25": 5.62,
+      "mean_pm25": 5.45,
       "min_pm25": 4.64,
-      "max_pm25": 6.35,
-      "stations": 54
+      "max_pm25": 6.16,
+      "stations": 109
     },
     {
       "target_date": "2027-01-02",
       "horizon_days": 14,
       "confidence": "medium",
       "confidence_pct": 52,
-      "mean_pm25": 5.78,
-      "min_pm25": 4.82,
-      "max_pm25": 6.58,
-      "stations": 54
+      "mean_pm25": 5.57,
+      "min_pm25": 4.8,
+      "max_pm25": 6.42,
+      "stations": 109
     },
     {
       "target_date": "2027-01-03",
       "horizon_days": 15,
       "confidence": "medium",
       "confidence_pct": 50,
-      "mean_pm25": 5.79,
-      "min_pm25": 4.9,
-      "max_pm25": 6.51,
-      "stations": 54
+      "mean_pm25": 5.57,
+      "min_pm25": 4.91,
+      "max_pm25": 6.34,
+      "stations": 109
     },
     {
       "target_date": "2027-01-04",
       "horizon_days": 16,
       "confidence": "low",
       "confidence_pct": 48,
-      "mean_pm25": 5.81,
-      "min_pm25": 4.96,
-      "max_pm25": 6.46,
-      "stations": 54
+      "mean_pm25": 5.57,
+      "min_pm25": 4.93,
+      "max_pm25": 6.26,
+      "stations": 109
     },
     {
       "target_date": "2027-01-05",
       "horizon_days": 17,
       "confidence": "low",
       "confidence_pct": 47,
-      "mean_pm25": 5.82,
-      "min_pm25": 4.89,
-      "max_pm25": 6.37,
-      "stations": 54
+      "mean_pm25": 5.57,
+      "min_pm25": 4.84,
+      "max_pm25": 6.26,
+      "stations": 109
     },
     {
       "target_date": "2027-01-06",
       "horizon_days": 18,
       "confidence": "low",
       "confidence_pct": 46,
-      "mean_pm25": 5.84,
-      "min_pm25": 4.82,
-      "max_pm25": 6.34,
-      "stations": 54
+      "mean_pm25": 5.57,
+      "min_pm25": 4.75,
+      "max_pm25": 6.28,
+      "stations": 109
     },
     {
       "target_date": "2027-01-07",
       "horizon_days": 19,
       "confidence": "low",
       "confidence_pct": 44,
-      "mean_pm25": 5.85,
-      "min_pm25": 4.82,
-      "max_pm25": 6.41,
-      "stations": 54
+      "mean_pm25": 5.57,
+      "min_pm25": 4.72,
+      "max_pm25": 6.31,
+      "stations": 109
     },
     {
       "target_date": "2027-01-08",
       "horizon_days": 20,
       "confidence": "low",
       "confidence_pct": 42,
-      "mean_pm25": 5.87,
-      "min_pm25": 4.82,
-      "max_pm25": 6.49,
-      "stations": 54
+      "mean_pm25": 5.57,
+      "min_pm25": 4.68,
+      "max_pm25": 6.4,
+      "stations": 109
     },
     {
       "target_date": "2027-01-09",
       "horizon_days": 21,
       "confidence": "low",
       "confidence_pct": 41,
-      "mean_pm25": 5.88,
-      "min_pm25": 4.82,
-      "max_pm25": 6.65,
-      "stations": 54
+      "mean_pm25": 5.57,
+      "min_pm25": 4.71,
+      "max_pm25": 6.47,
+      "stations": 109
     },
     {
       "target_date": "2027-01-10",
       "horizon_days": 22,
       "confidence": "low",
       "confidence_pct": 40,
-      "mean_pm25": 5.9,
-      "min_pm25": 4.82,
-      "max_pm25": 6.8,
-      "stations": 54
+      "mean_pm25": 5.57,
+      "min_pm25": 4.67,
+      "max_pm25": 6.59,
+      "stations": 109
     },
     {
       "target_date": "2027-01-11",
       "horizon_days": 23,
       "confidence": "low",
       "confidence_pct": 38,
-      "mean_pm25": 5.91,
-      "min_pm25": 4.79,
-      "max_pm25": 6.94,
-      "stations": 54
+      "mean_pm25": 5.57,
+      "min_pm25": 4.59,
+      "max_pm25": 6.65,
+      "stations": 109
     },
     {
       "target_date": "2027-01-12",
       "horizon_days": 24,
       "confidence": "low",
       "confidence_pct": 36,
-      "mean_pm25": 5.93,
-      "min_pm25": 4.75,
-      "max_pm25": 7.07,
-      "stations": 54
+      "mean_pm25": 5.57,
+      "min_pm25": 4.54,
+      "max_pm25": 6.73,
+      "stations": 109
     },
     {
       "target_date": "2027-01-13",
       "horizon_days": 25,
       "confidence": "low",
       "confidence_pct": 35,
-      "mean_pm25": 5.94,
-      "min_pm25": 4.71,
-      "max_pm25": 7.21,
-      "stations": 54
+      "mean_pm25": 5.57,
+      "min_pm25": 4.5,
+      "max_pm25": 6.81,
+      "stations": 109
     },
     {
       "target_date": "2027-01-14",
       "horizon_days": 26,
       "confidence": "low",
       "confidence_pct": 34,
-      "mean_pm25": 5.96,
-      "min_pm25": 4.74,
-      "max_pm25": 7.35,
-      "stations": 54
+      "mean_pm25": 5.57,
+      "min_pm25": 4.46,
+      "max_pm25": 6.88,
+      "stations": 109
     },
     {
       "target_date": "2027-01-15",
       "horizon_days": 27,
       "confidence": "low",
       "confidence_pct": 32,
-      "mean_pm25": 5.97,
-      "min_pm25": 4.73,
-      "max_pm25": 7.48,
-      "stations": 54
+      "mean_pm25": 5.57,
+      "min_pm25": 4.4,
+      "max_pm25": 6.96,
+      "stations": 109
     },
     {
       "target_date": "2027-01-16",
       "horizon_days": 28,
       "confidence": "low",
       "confidence_pct": 30,
-      "mean_pm25": 5.99,
-      "min_pm25": 4.68,
-      "max_pm25": 7.62,
-      "stations": 54
+      "mean_pm25": 5.57,
+      "min_pm25": 4.33,
+      "max_pm25": 7.03,
+      "stations": 109
     },
     {
       "target_date": "2027-01-17",
       "horizon_days": 29,
       "confidence": "low",
       "confidence_pct": 30,
-      "mean_pm25": 6.0,
-      "min_pm25": 4.59,
-      "max_pm25": 7.76,
-      "stations": 54
+      "mean_pm25": 5.57,
+      "min_pm25": 4.25,
+      "max_pm25": 7.13,
+      "stations": 109
     },
     {
       "target_date": "2027-01-18",
       "horizon_days": 30,
       "confidence": "low",
       "confidence_pct": 30,
-      "mean_pm25": 6.02,
-      "min_pm25": 4.54,
-      "max_pm25": 7.89,
-      "stations": 54
+      "mean_pm25": 5.57,
+      "min_pm25": 4.16,
+      "max_pm25": 7.24,
+      "stations": 109
     }
   ],
-  "station_count": 54
+  "station_count": 109
 }
