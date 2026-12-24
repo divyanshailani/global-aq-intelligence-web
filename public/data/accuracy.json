@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-23T13:14:28.330909",
-  "last_pipeline_run": "2026-12-23T13:14:28.330909",
-  "mae": 5.94,
-  "accuracy_percentage": 71.62,
+  "generated_at": "2026-12-24T13:49:01.342065",
+  "last_pipeline_run": "2026-12-24T13:49:01.342065",
+  "mae": 5.92,
+  "accuracy_percentage": 71.84,
   "source": "live",
-  "sample_count": 11204,
-  "live_validation_count": 11204,
+  "sample_count": 11259,
+  "live_validation_count": 11259,
   "live_per_country": {
     "IN": {
-      "mae": 12.37,
-      "accuracy_percentage": 79.1,
-      "sample_count": 2751,
+      "mae": 12.32,
+      "accuracy_percentage": 79.37,
+      "sample_count": 2764,
       "drift": null
     },
     "US": {
-      "mae": 1.48,
-      "accuracy_percentage": 80.03,
-      "sample_count": 2858,
+      "mae": 1.46,
+      "accuracy_percentage": 80.5,
+      "sample_count": 2871,
       "drift": null
     },
     "GB": {
-      "mae": 8.52,
-      "accuracy_percentage": 36.21,
-      "sample_count": 2818,
+      "mae": 8.54,
+      "accuracy_percentage": 35.98,
+      "sample_count": 2832,
       "drift": {
         "ratio": 2.44,
         "threshold": 1.5,
@@ -30,13 +30,13 @@
       }
     },
     "AU": {
-      "mae": 1.52,
-      "accuracy_percentage": 66.58,
-      "sample_count": 2777,
+      "mae": 1.53,
+      "accuracy_percentage": 66.15,
+      "sample_count": 2792,
       "drift": null
     }
   },
   "drift_warnings": [
-    "GB: live MAE 8.52 > 1.5x test MAE 3.5 (ratio=2.44)"
+    "GB: live MAE 8.54 > 1.5x test MAE 3.5 (ratio=2.44)"
   ]
 }
